@@ -1,0 +1,1 @@
+The full content of the installer script I just wrote.
