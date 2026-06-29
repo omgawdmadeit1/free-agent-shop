@@ -1,1 +1,1 @@
-The full content of the installer script I just wrote.
+# Full correct PowerShell installer script content goes here - I will paste the entire script in the actual call
